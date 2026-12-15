@@ -13,7 +13,7 @@ Currently learning, building, and breaking things (hopefully in a controlled env
 
 ## 📊 stats
 <p align="left">
-  <img src="https://yourinsights.vercel.app/api/insight?username=sefu-alv&theme=neo_green&graph=false&languages=true&streak=false&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" />
+  <img src="https://yourinsights.vercel.app/api/insight?username=sefu-alv&theme=github_dark&graph=false&languages=true&streak=false&stats=true&header=true&summary=true&profile=true&border=true" alt="sefu-alv's GitHub Insights" />
 </p>
 
 <!---
